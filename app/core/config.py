@@ -22,7 +22,7 @@ class Settings(BaseSettings):
     gemini_api_key: str = Field(default="")
     gemini_model: str = Field(default="gemini-2.0-flash")
 
-    cors_origins: str = Field(default="http://localhost:3000,http://localhost:5173")
+    cors_origins: str = Field(default="http://localhost:3000,http://localhost:5173,https://aura-ai-22.vercel.app")
 
     upload_dir: str = Field(default="uploads")
     max_upload_size_mb: int = Field(default=10)
